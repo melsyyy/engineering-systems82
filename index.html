@@ -18,7 +18,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Солнечные электростанции, ИБП, ветрогенераторы — Симферополь</title>
-<meta name="description" content="Продажа и монтаж солнечных электростанций, ИБП и ветрогенераторов под ключ в Симферополе и по всему Крыму. Проект и расчёт бесплатно. Тел. +7 978 022 72 22.">
+<meta name="description" content="Продажа и монтаж солнечных электростанций, ИБП и ветрогенераторов под ключ в Симферополе и по всему Крыму. Проект и расчёт бесплатно. Тел. +7 978 022 72 22, +7 978 284 70 02.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://energo-krym.ru/">
 <meta name="geo.region" content="RU-CRIM">
@@ -571,6 +571,16 @@ section{position:relative;padding:clamp(64px,9vw,120px) 0}
   .gallery-grid { grid-template-columns: 1fr; }
   .gal-item:nth-child(5) { grid-column: span 1; aspect-ratio: 1; }
 }
+
+/* ---------- Video ---------- */
+.video-section{background:var(--bg)}
+.video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:34px}
+.video-card{overflow:hidden;border:1px solid var(--line);border-radius:20px;background:var(--soft);box-shadow:var(--shadow)}
+.video-card video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#09111d}
+.video-card-content{padding:20px 22px 22px}
+.video-card h3{font-size:18px;margin-bottom:7px}
+.video-card p{color:var(--mute);font-size:14px}
+@media (max-width: 700px){.video-grid{grid-template-columns:1fr}}
 
 /* ---------- Advantages ---------- */
 .adv{background:var(--bg)}
@@ -1149,6 +1159,7 @@ html:not(.js) .reveal{opacity:1;transform:none}
   transition:transform .25s ease;
 }
 .call-number:hover{transform:scale(1.03)}
+.call-number--secondary{margin-top:8px;font-size:clamp(18px,4.5vw,25px)}
 .call-note{color:rgba(255,255,255,.6);font-size:14px}
 .call-actions{display:flex;flex-direction:column;gap:10px;margin-top:24px}
 .call-actions .btn{width:100%}
@@ -1303,6 +1314,7 @@ address{font-style:normal}
     <nav class="nav" aria-label="Основная навигация">
       <a href="#services">Услуги</a>
       <a href="#gallery">Объекты</a>
+      <a href="#videos">Видео</a>
       <a href="#advantages">Преимущества</a>
       <a href="#process">Процесс</a>
       <a href="#cta">Расчёт</a>
@@ -1310,8 +1322,9 @@ address{font-style:normal}
     <div class="head-cta">
       <a class="tel" href="tel:+79780227222">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        +7 978 022 72 22
+         +7 978 022 72 22
       </a>
+      <a class="tel" href="tel:+79782847002">+7 978 284 70 02</a>
       <a href="#cta" class="btn sun">Бесплатный расчёт</a>
       <button class="theme-btn" id="themeBtn" type="button" aria-label="Переключить тему оформления">
         <svg class="i-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -1331,6 +1344,7 @@ address{font-style:normal}
   </button>
   <a href="#services">Услуги</a>
   <a href="#gallery">Объекты</a>
+  <a href="#videos">Видео</a>
   <a href="#advantages">Преимущества</a>
   <a href="#process">Процесс</a>
   <a href="#cta">Расчёт</a>
@@ -1381,8 +1395,8 @@ address{font-style:normal}
         <span class="fc-value fc-sm">Большой</span>
       </div>
       <div class="float-card card-2">
-        <span class="fc-label">Экономия</span>
-        <span class="fc-value">−70%</span>
+        <span class="fc-label">Результат</span>
+        <span class="fc-value fc-sm">Полная автономность</span>
       </div>
     </div>
   </div>
@@ -1474,7 +1488,42 @@ address{font-style:normal}
       
       <div class="gal-item reveal"><button type="button" class="gal-btn"><img src="photo4.jpg" alt="Три гибридных солнечных инвертора перед установкой: Anenji и другие модели" width="900" height="675" loading="lazy" decoding="async"></button></div>
       <div class="gal-item reveal d1"><button type="button" class="gal-btn"><img src="photo5.jpg" alt="Система автономного питания в подвале: три инвертора Anenji и два литиевых аккумулятора" width="620" height="827" loading="lazy" decoding="async"></button></div>
-      <div class="gal-item reveal d2"><button type="button" class="gal-btn"><img src="photo6.jpg" alt="Инвертор Anenji, литиевая батарея ARPT и стабилизатор напряжения под лестницей дома" width="620" height="827" loading="lazy" decoding="async"></button></div>
+       <div class="gal-item reveal d2"><button type="button" class="gal-btn"><img src="photo6.jpg" alt="Инвертор Anenji, литиевая батарея ARPT и стабилизатор напряжения под лестницей дома" width="620" height="827" loading="lazy" decoding="async"></button></div>
+      <div class="gal-item reveal d3"><button type="button" class="gal-btn"><img src="photo_2026-12-02_12-58-17.jpg" alt="Оборудование системы автономного электроснабжения на объекте" width="640" height="853" loading="lazy" decoding="async"></button></div>
+      <div class="gal-item reveal"><button type="button" class="gal-btn"><img src="photo_2026-12-02_12-59-44.jpg" alt="Монтаж оборудования автономного электроснабжения" width="640" height="853" loading="lazy" decoding="async"></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= VIDEOS ======= -->
+<section class="video-section section" id="videos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">Видео с объектов</span>
+      <h2>Показываем работу систем вживую</h2>
+      <p>Посмотрите, как выглядит оборудование и как работает автономное электроснабжение на реальных объектах.</p>
+    </div>
+    <div class="video-grid">
+      <article class="video-card reveal">
+        <video controls preload="metadata" playsinline poster="photo_2026-12-02_12-58-17.jpg">
+          <source src="reel_svet_bez_seti.mp4" type="video/mp4">
+          Ваш браузер не поддерживает воспроизведение видео.
+        </video>
+        <div class="video-card-content">
+          <h3>Свет без сети</h3>
+          <p>Короткий ролик о работе системы автономного питания.</p>
+        </div>
+      </article>
+      <article class="video-card reveal d1">
+        <video controls preload="metadata" playsinline poster="photo_2026-12-02_12-59-44.jpg">
+          <source src="16592997998358.mp4" type="video/mp4">
+          Ваш браузер не поддерживает воспроизведение видео.
+        </video>
+        <div class="video-card-content">
+          <h3>Оборудование на объекте</h3>
+          <p>Видео с монтажом и готовой системой электроснабжения.</p>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -1614,6 +1663,7 @@ address{font-style:normal}
         <h3>Контакты</h3>
         <ul>
           <li><a href="tel:+79780227222">+7 978 022 72 22</a></li>
+          <li><a href="tel:+79782847002">+7 978 284 70 02</a></li>
           <li><address>Симферополь, ул. Крымской Правды, 8А</address></li>
         </ul>
       </div>
@@ -1639,7 +1689,8 @@ address{font-style:normal}
 
 <!-- Mobile sticky CTA -->
 <div class="mobile-cta">
-  <a href="tel:+79780227222" class="btn ghost" aria-label="Позвонить">
+  <!-- Основной номер для мобильной кнопки звонка -->
+  <a href="tel:+79780227222" class="btn ghost mobile-phone" aria-label="Позвонить по номеру +7 978 022 72 22">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
   </a>
   <a href="#cta" class="btn sun">Бесплатный расчёт</a>
@@ -1659,6 +1710,7 @@ address{font-style:normal}
     </button>
     <span class="sec-tag">Позвоните нам</span>
     <a class="call-number" href="tel:+79780227222">+7 978 022 72 22</a>
+    <a class="call-number call-number--secondary" href="tel:+79782847002">+7 978 284 70 02</a>
     <p class="call-note">Симферополь</p>
     <div class="call-actions">
       <a href="tel:+79780227222" class="btn sun">
